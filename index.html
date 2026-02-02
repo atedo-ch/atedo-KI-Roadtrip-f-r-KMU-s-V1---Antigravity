@@ -1,0 +1,104 @@
+
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KMU AI Roadtrip Kompass</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Arvo:wght@400;700&family=Outfit:wght@300;400;600;800;900&display=swap" rel="stylesheet">
+    <style>
+        /* Global font adjustment to Soho Pro with fallbacks */
+        body { 
+            font-family: 'Soho Pro', 'Arvo', serif; 
+        }
+        
+        h1, h2, h3, h4, button, .font-brand { 
+            font-family: 'Soho Pro', 'Arvo', serif; 
+        }
+
+        /* Bold-italic headings requirement */
+        h1, h2, h3, h4 {
+            font-style: italic;
+        }
+        
+        /* Updated Colors */
+        .bg-atedo-navy { background-color: #193250; }
+        .bg-atedo-teal { background-color: #54BAB6; }
+        .bg-atedo-coral { background-color: #EF7A64; }
+        .text-atedo-navy { color: #193250; }
+        .text-atedo-teal { color: #54BAB6; }
+        .text-atedo-coral { color: #EF7A64; }
+        .border-atedo-navy { border-color: #193250; }
+        .border-atedo-teal { border-color: #54BAB6; }
+        .border-atedo-coral { border-color: #EF7A64; }
+        
+        .gradient-atedo {
+          background: linear-gradient(135deg, #EF7A64 0%, #54BAB6 100%);
+        }
+        
+        .btn-atedo {
+          display: inline-flex;
+          align-items: center;
+          justify-content: space-between;
+          padding: 0.75rem 1.5rem;
+          border-radius: 9999px;
+          font-weight: 700;
+          transition: all 0.3s ease;
+          gap: 1rem;
+        }
+        
+        .btn-icon-circle {
+          width: 24px;
+          height: 24px;
+          border-radius: 50%;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          background: white;
+          color: #193250;
+          flex-shrink: 0;
+        }
+        
+        .btn-dark {
+          background-color: #193250;
+          color: white;
+        }
+        
+        .btn-light {
+          background-color: white;
+          color: #193250;
+          border: 1px solid #193250;
+        }
+        
+        .btn-light .btn-icon-circle {
+          background-color: #193250;
+          color: white;
+        }
+
+        .card-shadow {
+          box-shadow: 0 10px 30px -5px rgba(0, 0, 0, 0.3);
+        }
+
+        /* Ensure smooth transitions for font rendering */
+        * {
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+    </style>
+<script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "react": "https://esm.sh/react@^19.2.3",
+    "@google/genai": "https://esm.sh/@google/genai@^1.38.0",
+    "d3": "https://esm.sh/d3@^7.9.0"
+  }
+}
+</script>
+</head>
+<body class="bg-atedo-navy text-white antialiased">
+    <div id="root"></div>
+</body>
+</html>
